@@ -1,13 +1,13 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import React from 'react';
+
 import './card.scss';
 const Card = (props: any) => {
-    const { id, name, type, ascentBy, location, image } = props;
+    const { id, name, type, ascentBy, image } = props;
     return (
         <div className='card'>
             <div className='card-left'>
-                <div className='background-img'>{image}</div>
-                <div className='rank'>{id}</div>
+                <img src={image} title='img' className='background-img'></img>
+                <div className='rank'>#{id}</div>
             </div>
             <div className='card-middle'>
                 <div className='type'>{type}</div>

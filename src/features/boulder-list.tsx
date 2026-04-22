@@ -8,9 +8,6 @@ const BoulderList = () => {
                 return (
                     <Card id={index} name={b.name} type={'boulder'} ascentBy={b.repeat} location={b.fa} image={''} />
                 );
-                /*  <div>
-                        {index}-{b.name}-{b.grade}
-                    </div> */
             })}
         </>
     );
